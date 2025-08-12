@@ -1,0 +1,4 @@
+Currency,HedgeRatio,AvgForwardRate,Tenor_Months
+EUR,0.6,11.05,6
+USD,0.4,10.02,3
+CNY,0.0,1.45,0

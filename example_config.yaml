@@ -1,0 +1,28 @@
+base_cash_start: 450000000
+yoy_revenue_growth: 0.06
+
+currency_mix:
+  NOK: 0.15
+  EUR: 0.45
+  USD: 0.30
+  CNY: 0.10
+
+working_capital:
+  collection_curve: [0.5, 0.35, 0.1, 0.05]
+  payment_curve: [0.6, 0.4]
+
+fx_drift:
+  EUR: 0.001
+  USD: 0.001
+  CNY: 0.0005
+
+fx_events:
+  eur_q2q3_2025_strength_pct: 0.03
+  usd_q4_2025_volatility_sd: 0.015
+  cny_2026_strength_pct: 0.02
+
+horizon:
+  years: 3
+
+cost_assumptions:
+  annual_inflation: 0.03
